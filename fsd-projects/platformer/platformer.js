@@ -46,12 +46,13 @@ createPlatform(1300, 500, 30, 20, "blue")
     // TODO 3 - Create Collectables
 createCollectable("database", 1050, 150);
 createCollectable("database", 200, 170, 0.5, 0.7);
-
+createCollectable("database", 400, 550);
+createCollectable("database", 350, 350)
     
     // TODO 4 - Create Cannons
 createCannon("top", 200, 1000);
 createCannon("right", 200, 2000);
-    
+createCannon("top", 900, 900) 
     
     //////////////////////////////////
     // ONLY CHANGE ABOVE THIS POINT //
